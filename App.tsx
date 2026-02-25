@@ -1,20 +1,21 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { NavigationContainer } from "@react-navigation/native";
+import { createNativeStackNavigator } from "@react-navigation/native-stack";
+import { WalletScanner } from "./src/WalletScanner";
+import { Footer } from "./src/Footer";
+import { SwapPage } from "./src/SwapPage";
 
+
+
+const Stack=createNativeStackNavigator();
 export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
-  );
+ 
+return (
+<NavigationContainer>
+  <Stack.Navigator>
+  <Stack.Screen name="WalletScreen" component={WalletScanner} options={{headerShown: false}} />
+  <Stack.Screen name="SwapPage" component={SwapPage} />
+  </Stack.Navigator>
+</NavigationContainer>
+   
+);
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
