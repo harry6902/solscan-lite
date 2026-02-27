@@ -182,7 +182,8 @@ const s=StyleSheet.create({
     input:{
         color:"white",
         fontSize:40,
-        fontWeight:600
+        fontWeight:600,
+        
     },
     btn: {
         flex:1,

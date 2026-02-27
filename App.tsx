@@ -12,8 +12,8 @@ export default function App() {
 return (
 <NavigationContainer>
   <Stack.Navigator>
-  <Stack.Screen name="WalletScreen" component={WalletScanner} options={{headerShown: false}} />
-  <Stack.Screen name="SwapPage" component={SwapPage} options={{headerShown:false}} />
+    <Stack.Screen name="WalletScreen" component={WalletScanner} options={{headerShown: false}} />
+    <Stack.Screen name="SwapPage" component={SwapPage} options={{headerShown:false}} />
   </Stack.Navigator>
 </NavigationContainer>
    
